@@ -5,10 +5,10 @@ module.exports = {
   coveragePathIgnorePatterns: ['node_modules', '.internal'],
   coverageThreshold: {
     global: {
-      lines: 1,
-      functions: 1,
-      branches: 1,
-      statements: 1,
+      lines: 40,
+      functions: 40,
+      branches: 40,
+      statements: 40,
     },
   },
   transform: {},
