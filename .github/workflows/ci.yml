@@ -40,6 +40,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           parallel: true
           flag-name: run-${{ matrix.node-version }}
+        continue-on-error: true
 
   # Step 6: Finalize Coveralls report (after all matrix jobs complete)
   coveralls:
@@ -52,3 +53,4 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           parallel-finished: true
+        continue-on-error: true
