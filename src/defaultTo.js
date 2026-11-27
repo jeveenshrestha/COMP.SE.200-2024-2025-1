@@ -17,7 +17,7 @@
  * // => 10
  */
 function defaultTo(value, defaultValue) {
-  return value == null ? defaultValue : value
+  return value === undefined || Number.isNaN(value) ? defaultValue : value
 }
 
 export default defaultTo
